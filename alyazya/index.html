@@ -7,10 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700;800&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{--bg:#dff3fd;--sky:#9fdcf7;--blue:#5bc0eb;--deep:#1b4f72;--ink:#12324a;--card:#fff}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;
 --bg:light-dark(#dff3fd,#0c2233);--sky:light-dark(#9fdcf7,#123650);--blue:light-dark(#5bc0eb,#7fd3f7);
 --deep:light-dark(#1b4f72,#cfeeff);--ink:light-dark(#12324a,#e6f6ff);--card:light-dark(#ffffff,#15304a);
---acai:#4b1d4f;--gold:#f2b632;--red:#d7263d}
+--acai:#4b1d4f;--gold:#f2b632;--red:#d7263d}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
